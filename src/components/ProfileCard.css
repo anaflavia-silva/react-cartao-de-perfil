@@ -1,0 +1,63 @@
+/* Container principal do cartão de perfil */
+.card-container {
+  background-color: white; /* Fundo branco para destacar o cartão */
+  border-radius: 15px; /* Bordas arredondadas para visual moderno */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para profundidade */
+  overflow: hidden; /* Esconde conteúdo que ultrapassar */
+  margin: 10px auto; /* Centraliza o cartão na tela */
+  width: 300px; /* Largura fixa do cartão */
+  transition: transform 0.2s, box-shadow 0.2s; /* Animação ao passar o mouse */
+}
+
+/* Efeito de elevação ao passar o mouse */
+.card-container:hover {
+  transform: translateY(-5px); /* Move o cartão para cima */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Sombra mais forte */
+}
+
+/* Cabeçalho do cartão, fundo com gradiente */
+.card-header {
+  background: linear-gradient(
+    45deg,
+    #4a90e2,
+    #0073b1
+  ); /* Gradiente azul para destaque */
+  padding: 30px 20px; /* Espaçamento interno */
+  position: relative; /* Necessário para posicionar a imagem */
+  height: 90px; /* Altura fixa do cabeçalho */
+}
+
+/* Imagem de perfil centralizada e circular */
+.profile-img {
+  width: 140px; /* Tamanho da imagem */
+  height: 140px;
+  border-radius: 50%; /* Deixa a imagem redonda */
+  border: 5px solid white; /* Borda branca para destacar */
+  object-fit: cover; /* Mantém proporção da imagem */
+  display: block;
+  margin: 0 auto;
+  position: absolute; /* Posiciona sobre o cabeçalho */
+  bottom: -70px; /* Metade da altura para fora do cabeçalho */
+  left: 0;
+  right: 0;
+}
+
+/* Área do corpo do cartão para nome e cargo */
+.card-body {
+  padding: 90px 25px 25px 25px; /* Espaço para acomodar a imagem e conteúdo */
+}
+
+/* Nome do perfil em destaque */
+.profile-name {
+  margin: 0;
+  color: #333; /* Cor escura para contraste */
+  font-size: 24px; /* Tamanho grande para destaque */
+  font-weight: 600; /* Negrito */
+}
+
+/* Cargo ou título do perfil */
+.profile-title {
+  margin: 5px 0 0;
+  color: #777; /* Cinza para subtítulo */
+  font-size: 16px; /* Tamanho menor para subtítulo */
+}
